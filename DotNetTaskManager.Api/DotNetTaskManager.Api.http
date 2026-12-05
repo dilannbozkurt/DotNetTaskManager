@@ -1,0 +1,6 @@
+@DotNetTaskManager.Api_HostAddress = http://localhost:5246
+
+GET {{DotNetTaskManager.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
