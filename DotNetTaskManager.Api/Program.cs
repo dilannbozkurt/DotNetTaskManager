@@ -7,6 +7,7 @@ using Microsoft.IdentityModel.Tokens;
 using DotNetTaskManager.Infrastructure.Data.Repositories;
 using DotNetTaskManager.Application.Features.Auth;
 using Microsoft.OpenApi.Models;
+using DotNetTaskManager.Application.Features.Projects;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -14,6 +15,8 @@ builder.Services.AddScoped<IPasswordService, PasswordService>();
 builder.Services.AddScoped<ITokenService, TokenService>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
 builder.Services.AddScoped<IAuthService, AuthService>();
+builder.Services.AddScoped<IProjectRepository, ProjectRepository>();
+builder.Services.AddScoped<IProjectService, ProjectService>();
 
 var jwtKey = builder.Configuration["Jwt:Key"]
     ?? throw new InvalidOperationException("JWT Key is missing.");
