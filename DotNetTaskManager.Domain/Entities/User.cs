@@ -1,3 +1,4 @@
+using DotNetTaskManager.Domain.Constants;
 
 namespace DotNetTaskManager.Domain.Entities;
 
@@ -11,7 +12,7 @@ public class User
 
     public string PasswordHash { get; set; } = string.Empty;
 
-    public string Role { get; set; } = "User";
+   public string Role { get; set; } = UserRoles.User;
 
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
 

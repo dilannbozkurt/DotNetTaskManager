@@ -2,6 +2,7 @@
 using DotNetTaskManager.Application.DTOs.Auth;
 using DotNetTaskManager.Application.Interfaces;
 using DotNetTaskManager.Domain.Entities;
+using DotNetTaskManager.Domain.Constants;
 
 namespace DotNetTaskManager.Application.Features.Auth;
 
@@ -44,7 +45,7 @@ public class AuthService : IAuthService
             FullName = request.FullName.Trim(),
             Email = email,
             PasswordHash = _passwordService.HashPassword(request.Password),
-            Role = "User",
+            Role = UserRoles.User,
             IsActive = true
         };
 
