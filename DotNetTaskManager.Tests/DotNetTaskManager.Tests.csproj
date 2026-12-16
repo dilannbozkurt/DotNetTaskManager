@@ -21,6 +21,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DotNetTaskManager.Application\DotNetTaskManager.Application.csproj" />
+    <ProjectReference Include="..\DotNetTaskManager.Infrastructure\DotNetTaskManager.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
